@@ -266,4 +266,110 @@ export const projects: Project[] = [
     ],
     review: { heading: "Client review (via Fiverr)", image: { file: "image_implementation_smart_ads_2", guide: "Client review" } },
   },
+  {
+    slug: "interactive-video-game",
+    title: "Interactive Video Game",
+    subtitle: "Interactive YouTube mini-game using Closed Captions as a playable character",
+    cover: { file: "image_interactive_video_1", guide: "YouTube Interactive Gameplay & Carrot Caption Character" },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: indie },
+      { label: "Period", value: "2025" },
+      { label: "Platform", value: "YouTube (Interactive Video)" },
+      { label: "Team", value: "1-Person (Solo Developer)" },
+      { label: "Focus", value: "Procedural Level Design, Gameplay Programming & Interactive Media" },
+    ],
+    link: { label: "YouTube", url: "https://youtu.be/11OoHBCvBQA" },
+    overview: [
+      "A client commissioned an interactive browser-based mini-game hosted directly on YouTube. The core concept transforms YouTube's built-in Closed Captions (CC) feature into a playable character—allowing viewers to steer a carrot icon through an auto-scrolling obstacle course using YouTube's native caption dragging controls.",
+    ],
+    responsibilities: [
+      "Engineered a procedural, randomized obstacle-course generator in Unity using ScriptableObject configurations",
+      "Implemented an automated horizontal scrolling world system with clean finish-line boundary detection",
+      "Built a duration-synced intro dialogue UI system using TextMeshPro",
+      "Captured high-framerate, clean gameplay footage in Unity using OBS Studio",
+      "Configured and published the final video on YouTube with custom-styled captions acting as the playable avatar",
+    ],
+    blocks: [
+      {
+        heading: "Random Generated Map",
+        images: [
+          { file: "image_interactive_video_2", guide: "LevelManager.MapContentGenerator content" },
+          { file: "image_interactive_video_3", guide: "ObstacleConfig ScriptableObject" },
+        ],
+        body: [
+          "Procedurally assembles varied, fair obstacle courses with configurable safe zones at both the start and finish lines so players have time to read onboarding instructions and complete the run cleanly.",
+        ],
+        tech: ["Unity", "C#", "ScriptableObject"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "LevelManager.MapContentGenerator() calculates total spawn slots across three distinct zones: an intro safe gap (emptyIntroObstacleCount), the active play area (obstacleSpawnCount), and a finish buffer (obstacleEmptyGapToFinish).",
+              "For each play-area slot, the generator randomly selects an ObstacleConfigData pattern from ObstacleConfig (ScriptableObject) and instantiates an ObstacleGroup at fixed obstacleRangeUnit intervals.",
+              "ObstacleGroup.SetObstacleActive() maps each ObstacleType (Close, Open, MoveA, MoveB) to static or moving hazards, randomizes static obstacle sprites via SetRandomSprite(), and randomly swaps MoveA/MoveB patrol endpoints using Random.Range(0, 2) for replayability.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Automated Scrolling Map",
+        images: [
+          { file: "image_interactive_video_4", guide: "GameManager.Update() content" },
+          { file: "image_interactive_video_5", guide: "LevelManager.DoFixedUpdate() content" },
+        ],
+        body: [
+          "Drives continuous horizontal world movement upon level start and halts cleanly at the finish line to match deterministic video playback timing.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "GameManager.Update() listens for the Space key to call LevelManager.MapEnableMoving(true), initiating world scrolling for video recording.",
+              "LevelManager.DoFixedUpdate() translates the parent rootMap transform by mapSpeed (new Vector3(xMapSpeed, 0, 0) * Time.deltaTime) on each physics step.",
+              "A boundary check (finishObject.transform.position.x > (0 + stopOffsetX)) monitors the spawned FinishObject; once reached, scrolling halts (isMapMoving = false) and triggers the completion message (\"Carrot Delivered!\").",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Automated Dialogue System",
+        images: [
+          { file: "image_interactive_video_6", guide: "IntroConfig ScriptableObject" },
+        ],
+        body: [
+          "Displays timed, sequential onboarding messages synchronized with the player's safe-zone traversal, followed by a completion prompt.",
+        ],
+        tech: ["Unity", "C#", "ScriptableObject", "TextMeshPro"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Dialogue entries (introMessage, showDurationInSec) are stored in IntroConfig (ScriptableObject at Assets/Config/IntroConfig.asset).",
+              "LevelManager.DoInit() sums total intro duration to compute emptyIntroObstacleCount (obstacleEmptyGapFromIntro * introDurationInSec), ensuring the opening safe zone scales automatically with dialogue length.",
+              "During LevelManager.DoUpdate(), introTimer advances while isMapMoving is true, cycling through introDatas via ShowIntroMessage() and hiding the dialogue box once all entries complete.",
+              "UIManager updates the TextMeshProUGUI component and calls LayoutRebuilder.ForceRebuildLayoutImmediate(rectBoxIntro) to dynamically resize the dialogue container.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Screen Recording & Caption as Character",
+        body: [
+          "Captures the scrolling Unity level and configures YouTube's Closed Captions system so viewers can control the character directly inside the video player.",
+        ],
+        tech: ["OBS Studio", "YouTube Studio (Closed Captions)"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Recorded the Unity game viewport using OBS Studio at a consistent frame rate and resolution to ensure predictable obstacle pacing during YouTube playback.",
+              "Uploaded the rendered video to YouTube and enabled custom-styled Closed Captions featuring a carrot icon, allowing players to click and drag the caption box across the player as their character.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
