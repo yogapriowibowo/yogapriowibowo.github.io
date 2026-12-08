@@ -444,4 +444,74 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "hexa-jelly-merge",
+    title: "Hexa Jelly Merge",
+    subtitle: "Alegrium - Game Developer",
+    cover: {
+      file: "image_hexa_jelly_merge_1",
+      guide: "Gameplay Overview - Neighbor Cluster & Board Layout",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Alegrium (PT. Alegrium Digital Ventures)" },
+      { label: "Period", value: "2024" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "2-Person Programming Team" },
+      { label: "Focus", value: "Gameplay Programming" },
+    ],
+    link: {
+      label: "Gameplay Preview",
+      url: "https://drive.google.com/file/d/1VhSyGq73oaqNEdFl4Wk-v22IdnBmNKsT/view?usp=sharing",
+    },
+    overview: [
+      "Hexa Jelly Merge is a puzzle prototype developed at Alegrium. Players merge three or more adjacent hexagonal tiles sharing the same number to form higher-value tiles, requiring strategic board management to prevent the grid from filling up.",
+    ],
+    responsibilities: [
+      "Engineered hexagonal tile-merging mechanics, cascading chain-combo rules, and grid pathfinding systems in accordance with the game design documentation.",
+    ],
+    blocks: [
+      {
+        heading: "Merging Rules",
+        images: [
+          {
+            file: "image_hexa_jelly_merge_1",
+            guide: "Neighbor Cluster Detection - Matching Yellow 4 Tiles",
+          },
+          {
+            file: "image_hexa_jelly_merge_2",
+            guide: "Smart Merge Destination Selection - Green 2 Tiles Aligning Near Blue 3s",
+          },
+          {
+            file: "image_hexa_jelly_merge_3",
+            guide: "Automatic Chain Reactions - Combo 3 Trigger",
+          },
+          {
+            file: "image_hexa_jelly_merge_4",
+            guide: "Synchronized Jelly Animations & Feedback - Soft-Body Stretch & Particles",
+          },
+          {
+            file: "image_hexa_jelly_merge_5",
+            guide: "Grid Pathfinding & Space Validation - Dashed Outline Placement Preview",
+          },
+        ],
+        body: [
+          "Implements the core hexagonal tile-merging detection, cascading chain reactions, synchronized visual/physics feedback, and grid-based pathfinding.",
+        ],
+        tech: ["Unity", "C#", "DOTween", "UniTask"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Neighbor Cluster Detection: Whenever new tiles are placed on the board, the system automatically scans all 6 surrounding hexagonal directions to find and group connected tiles with matching numbers.",
+              "Smart Merge Destination Selection: When three or more matching tiles connect, the system evaluates the group using a 5-step priority rule—choosing the best destination cell to merge into based on further combo potential, avoiding unwanted collisions, or selecting the tile with the most neighbors.",
+              "Automatic Chain Reactions (Combos): After a merge upgrades a tile to a higher number, the system immediately re-checks the surrounding board to trigger consecutive chain combos automatically until no valid matches remain.",
+              "Synchronized Jelly Animations & Feedback: The game calculates the final board state first for accuracy, then plays smooth tile-sliding movements, bouncy jelly soft-body physics, particle trails, and pitched sound effects.",
+              "Grid Pathfinding & Space Validation: Built an A* pathfinding system to check valid routes across the board, detect blocked tiles, and find the nearest available empty space when needed.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
