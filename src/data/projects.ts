@@ -372,4 +372,76 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "finding-momo",
+    title: "Finding Momo",
+    subtitle: "Visual Dart - Game Developer",
+    cover: { file: "image_finding_momo_1", guide: "Store thumbnail" },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Visual Dart (Visual Dart Co., Ltd)" },
+      { label: "Period", value: "2025" },
+      { label: "Platform", value: "Steam" },
+      { label: "Team", value: "3-Person" },
+      { label: "Focus", value: "Gameplay Programming & Team Lead" },
+    ],
+    link: { label: "Steam", url: "https://store.steampowered.com/app/4001640/Finding_Momo/" },
+    overview: [
+      "Finding Momo is a company game project featuring official mascot characters from the Big Game Event Exhibition in Busan, South Korea. The game carries an environmental campaign message promoting ocean cleanliness, combining fast-paced endless runner gameplay with integrated mini-games.",
+    ],
+    responsibilities: [
+      "Refactored a legacy project architecture to make it more robust, scalable, and maintainable",
+      "Engineered a procedurally generated endless map system with memory-efficient pooling",
+      "Implemented side mini-game features with seamless transitions from the core gameplay",
+      "Led and mentored 2 junior programmers throughout development",
+    ],
+    blocks: [
+      {
+        heading: "Refactor Legacy Project",
+        body: [
+          "The project was initially built by a junior Unity programmer, resulting in a disorganized codebase that made adding new features difficult and error-prone. Upon joining the project, I decided to rebuild the project architecture from the ground up while preserving and following the existing game design.",
+        ],
+        tech: ["Unity", "C#"],
+      },
+      {
+        heading: "Random Generated Endless Map",
+        images: [{ file: "image_finding_momo_2", guide: "Endless runner gameplay" }],
+        body: [
+          "As an endless runner, the game required levels that felt continuously varied while remaining memory-efficient. Under the refactored architecture, I designed a dynamic map generation and recycling system to achieve both.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Prepared modular map prefabs pre-configured with coin collectibles and spawn points for special collectibles.",
+              "Pre-spawned an initial sequence of around 10 map segments at the start of each run.",
+              "Monitored player progression so that once the character reaches the 7th map segment, 1 to 3 passed segments behind the player are deactivated and cached inside a data container for reuse.",
+              "Dynamically spawned new segments or recycled 1 to 3 cached segments from the data container ahead of the player to maintain a seamless endless track.",
+              "Randomized special collectible placement on each map segment every time it is spawned or recycled.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mini Game Side Feature",
+        images: [{ file: "image_finding_momo_3", guide: "Surfing mini-game" }],
+        body: [
+          "Players can enter a mini-game mid-run by passing through special gates encountered on the track. The mini-game introduces distinct mechanics from the core runner: whereas the core gameplay relies on horizontal left-and-right lane movement, the surfing-themed mini-game shifts to vertical control, requiring players to press and hold the Spacebar to ascend and release it to descend.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Displayed a loading screen overlay as soon as the player triggers a mini-game gate.",
+              "Behind the loading screen, stored all active core-game map segments into a reusable data container while recording the exact sequence of the last spawned segments.",
+              "Spawned the surfing mini-game map segments using the same modular map generation system.",
+              "Upon mini-game completion, stored the mini-game map segments back into the shared data container and restored the core-game map segments based on the recorded last-spawned state.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
