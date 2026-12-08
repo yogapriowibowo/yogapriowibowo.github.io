@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { projects } from "../data/projects";
 import ImageSlot from "../components/ImageSlot";
+import ImageCarousel from "../components/ImageCarousel";
 
 export default function ProjectPage({ slug }: { slug: string }) {
   const i = projects.findIndex(p => p.slug === slug);
@@ -31,7 +32,7 @@ export default function ProjectPage({ slug }: { slug: string }) {
         <section key={b.heading} className="block">
           <h2>{b.heading}</h2>
           {b.body?.map((t, n) => <p key={n}>{t}</p>)}
-          {b.images && <div className={`shots n${b.images.length}`}>{b.images.map(im => <ImageSlot key={im.file} img={im} />)}</div>}
+          {b.images && b.images.length > 0 && <ImageCarousel images={b.images} />}
           {b.tech && <ul className="tags" aria-label="Technology">{b.tech.map(t => <li key={t}>{t}</li>)}</ul>}
           {b.lists?.map((l, n) => (
             <div key={n}>

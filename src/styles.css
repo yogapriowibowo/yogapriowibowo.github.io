@@ -69,6 +69,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 .block h3{margin-top:24px}
 .shots{display:grid;gap:16px;margin:24px 0}
 .shots.n2,.shots.n3{grid-template-columns:1fr;}
+.shot-single,.carousel{margin:24px 0}
+.shot-caption{margin-top:10px;font-size:.9rem;color:var(--mut);line-height:1.45}
+.carousel{outline:none}
+.carousel-viewport{position:relative;overflow:hidden;border-radius:14px}
+.carousel-track{display:flex;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.carousel-slide{flex:0 0 100%;min-width:0}
+.carousel-slide .slot img{object-fit:contain}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 86%,transparent);backdrop-filter:blur(6px);color:var(--fg);font-size:1.5rem;line-height:1;display:grid;place-items:center;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.carousel-btn:hover{background:var(--card);border-color:var(--acc);color:var(--acc)}
+.carousel-prev{left:12px}
+.carousel-next{right:12px}
+.carousel-footer{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:10px;flex-wrap:wrap}
+.carousel-footer .shot-caption{margin-top:0;flex:1 1 280px}
+.carousel-controls{display:flex;align-items:center;gap:12px;margin-left:auto}
+.carousel-dots{display:flex;align-items:center;gap:6px}
+.carousel-dot{width:8px;height:8px;padding:0;border-radius:999px;border:0;background:var(--line);cursor:pointer;transition:background .15s ease,transform .15s ease}
+.carousel-dot:hover{background:var(--mut)}
+.carousel-dot.active{background:var(--acc);transform:scale(1.25)}
+.carousel-counter{font-size:.82rem;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0;padding:0}
 .tags li{font-size:.8rem;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--mut)}
 .next{display:block;margin-top:96px;padding-top:24px;border-top:1px solid var(--line);font:400 1.8rem/1.2 var(--serif);text-decoration:none}
