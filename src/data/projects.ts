@@ -592,4 +592,79 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "monsterium-brawl-arena",
+    title: "Monsterium Brawl Arena",
+    subtitle: "Portrait Casual 4-Player Arena Brawler & Collect-and-Build Mobile Game",
+    cover: { file: "image_monsterium_brawl_arena_1", guide: "Show Gameplay" },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Alegrium (PT. Alegrium Digital Ventures)" },
+      { label: "Time On Project", value: "2022" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "2-Person Programming Team" },
+      { label: "Focus", value: "Gameplay Programming" },
+    ],
+    link: {
+      label: "Gameplay Preview",
+      url: "https://drive.google.com/file/d/1rPZFztKiFzcneh2X3jeJBkHtdRPdbX6q/view?usp=sharing",
+    },
+    overview: [
+      "Compete against three rival monsters in fast-paced portrait arena matches to collect glowing Monsterium blocks, steal resources from opponents, and assemble your main monster to claim victory.",
+    ],
+    responsibilities: [
+      "Develop responsive portrait-oriented virtual joystick and skill button controls for fast-paced 4-player arena combat.",
+      "Implement the core collect-and-deposit resource loop, including carrying capacity limits, resource stealing on hit, and Base construction progress.",
+      "Architect a modular skill and monster customization system supporting character-specific attributes, energy-charged active skills, and 6-slot body part assembly.",
+    ],
+    blocks: [
+      {
+        heading: "Arena Overview & Podium",
+        images: [{ file: "image_monsterium_brawl_arena_2", guide: "Podium" }],
+      },
+      {
+        heading: "Gameplay Controller",
+        images: [
+          { file: "image_monsterium_brawl_arena_3", guide: "Virtual Joystick" },
+          { file: "image_monsterium_brawl_arena_4", guide: "Deposit Resources" },
+        ],
+        body: [
+          "Designed a responsive virtual joystick controller tailored for a 4-player arena brawler (~2-minute 30-second rounds) featuring collect-and-deposit mechanics in portrait orientation. Players maneuver their monster to gather Monsterium blocks up to their carrying capacity, collide with or attack rivals to knock loose and steal their carried resources, and deposit blocks at their Base until construction progress reaches 100% to build the main monster.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Implemented virtual joystick input handling for smooth movement, attack orientation, and fast-paced 4-player combat in portrait mode.",
+              "Built the Monsterium collect-and-deposit loop enforcing character Capacity limits, resource drop-and-steal mechanics upon collision or attack, Base construction progress tracking (0-100%), and match round timers.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Unique Skill System",
+        images: [
+          { file: "image_monsterium_brawl_arena_5", guide: "Skill Active" },
+          { file: "image_monsterium_brawl_arena_6", guide: "Use Skill" },
+          { file: "image_monsterium_brawl_arena_7", guide: "New Component" },
+          { file: "image_monsterium_brawl_arena_8", guide: "Assign Component" },
+          { file: "image_monsterium_brawl_arena_9", guide: "Full Equipment" },
+        ],
+        body: [
+          "Built a modular skill and customization system supporting distinct character stats (such as Chomper with Attack, HP, Speed, and Capacity attributes) and equippable body parts. Players collect yellow energy pickups in the arena to charge and trigger cooldown-based active skill buttons (such as a close-range bite attack) in the bottom-right corner. Through the Research & Build system, players craft and attach components (such as Claw Hand and Bunny Ear) across 6 body slots (Front, Right, Back, Left, Top, Bottom) to boost stats and unlock additional active skill slots.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Architected a data-driven modular system for base character stats and 6 equippable body slots (Front, Right, Back, Left, Top, Bottom) to dynamically calculate stat modifiers (Attack, HP, Speed, Capacity) and unlock extra active skill slots.",
+              "Implemented arena energy pickup accumulation, cooldown-managed active skill triggers, and combat hit/damage execution against opponents.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
