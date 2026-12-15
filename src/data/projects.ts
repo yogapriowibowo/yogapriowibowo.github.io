@@ -514,4 +514,82 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "pixel-shoot-3d",
+    title: "Pixel Shoot 3D",
+    subtitle: "Arcade Block-Shooting Puzzle to Build 3D Voxel Art",
+    cover: {
+      file: "image_pixel_shoot_3D_1",
+      guide: "Show Gameplay",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Alegrium (PT. Alegrium Digital Ventures)" },
+      { label: "Period", value: "2023" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "2-Person Programming Team" },
+      { label: "Focus", value: "Gameplay Programming" },
+    ],
+    link: {
+      label: "Gameplay Preview",
+      url: "https://drive.google.com/file/d/1_yKZvRHD4xs-wRnlF2G2sCbcZEjnIX7H/view?usp=drive_link",
+    },
+    overview: [
+      "Pixel Shoot 3D is an arcade puzzle shooter where players launch colored polyomino blocks to clear rows and assemble 3D voxel art models.",
+    ],
+    responsibilities: [
+      "Engineered the core block-shooting, row-clearing, and 3D voxel-filling gameplay mechanics.",
+    ],
+    blocks: [
+      {
+        heading: "Core Gameplay Mechanics",
+        images: [
+          {
+            file: "image_pixel_shoot_3D_2",
+            guide: "Drag and aim mechanics",
+          },
+          {
+            file: "image_pixel_shoot_3D_3",
+            guide: "Column highlight preview",
+          },
+          {
+            file: "image_pixel_shoot_3D_4",
+            guide: "Row clear mechanics",
+          },
+          {
+            file: "image_pixel_shoot_3D_5",
+            guide: "3D voxel mold filling",
+          },
+          {
+            file: "image_pixel_shoot_3D_6",
+            guide: "Voxel complete - Well Done",
+          },
+          {
+            file: "image_pixel_shoot_3D_7",
+            guide: "Voxel complete - Level Complete",
+          },
+          {
+            file: "image_pixel_shoot_3D_8",
+            guide: "Play area boundary line",
+          },
+        ],
+        body: [
+          "Pixel Shoot 3D is an arcade puzzle shooter where players launch colored polyomino blocks to clear rows and assemble 3D voxel art models. At the bottom of the grid board, players drag block pieces horizontally—guided by a transparent column highlight—and release to shoot them toward the top stack.",
+          "Completing a full horizontal row shatters the cleared blocks and sends the pieces flying upward to fill matching color slots on a 3D silhouette mold. Each level features a distinct voxel target, progressing from a pink heart (Level 1), green-leafed yellow corn (Level 2), and red-and-white candy cane (Level 3) to a chocolate-and-pink popsicle (Level 4) and a blue, red, and yellow rocket (Level 5). Once the mold is 100% filled, the completed 3D object rotates to showcase the result alongside confetti effects and a \"WellDone!\" banner.",
+          "To maintain tension, a red dashed boundary line divides the middle of the board. If uncleared blocks stack downward past this safety line, the player loses and must retry the level via the top-left restart button.",
+        ],
+        tech: ["Unity", "C#", "3D Grid & Voxel System"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Built the core gameplay loop using a grid-based coordinate system to manage polyomino spawning, horizontal drag input, dynamic column-highlight previews, and upward block launching.",
+              "Implemented row-completion detection that clears full horizontal lines and transitions shattered pieces to color-matched target slots on the 3D voxel mold.",
+              "Structured level progression data to define color-coded 3D voxel silhouettes across stages, paired with win-state showcase animations (object rotation and confetti VFX) and middle-line stack overflow checks to trigger fail states and level restarts.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
