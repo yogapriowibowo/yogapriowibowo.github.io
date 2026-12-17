@@ -667,4 +667,53 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "cash-inc",
+    title: "Cash Inc",
+    subtitle: "Revamped the in-game shop menu to deliver a cleaner layout and smoother browsing experience",
+    cover: { file: "image_cash_inc_1", guide: "Show shop menu section 1" },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Alegrium (PT. Alegrium Digital Ventures)" },
+      { label: "Time On Project", value: "2021" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "2-Person Programming Team" },
+      { label: "Focus", value: "Gameplay Programming, Revamp UI/UX" },
+    ],
+    link: {
+      label: "Google Play",
+      url: "https://play.google.com/store/apps/details?id=com.alegrium.cong2&hl=en",
+    },
+    overview: [
+      "Cash, Inc. Fame & Fortune Game is a free-to-play mobile idle clicker and business tycoon game originally developed by Indonesian studio Alegrium and published by Lion Studios Plus (released October 2017) on Android and iOS. Players build a towering business empire by tapping to earn revenue, unlocking and upgrading new business floors, and recruiting VIP managers to automate income even while offline. Featuring a prestige (time-travel) system for permanent profit bonuses, tower renovations, and a competitive Rich List leaderboard, the game delivers a fast-paced casual loop centered on exponential growth.",
+    ],
+    responsibilities: [
+      "Revamped the in-game shop menu UI/UX based on designs and prefabs provided by the UI/UX team.",
+      "Integrated and wired the new shop menu prefabs into the existing game systems to ensure full functionality.",
+    ],
+    blocks: [
+      {
+        heading: "Revamp UI/UX Shop Menu",
+        images: [
+          { file: "image_cash_inc_1", guide: "Show shop menu section 1" },
+          { file: "image_cash_inc_2", guide: "Show shop menu section 2" },
+          { file: "image_cash_inc_3", guide: "Show shop menu section 3" },
+        ],
+        body: [
+          "Revamped the in-game shop menu to deliver a cleaner layout and smoother browsing experience across its four main sections. Working within a two-person programming team, I translated the updated UI/UX into the live game environment while preserving existing shop logic and gameplay stability.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Collaborated with the UI/UX team, who prepared the shop menu mockups in Figma and assembled the base prefabs in Unity.",
+              "Connected the prefab UI elements, interactive controls, and displays to the underlying game and shop systems.",
+              "Ensured all revamped shop menu sections functioned properly within the existing Unity and C# codebase.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
