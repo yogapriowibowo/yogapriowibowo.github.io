@@ -759,4 +759,80 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "kucing-oren-rogue-knight",
+    title: "Kucing Oren Rogue Knight",
+    subtitle: "A Portrait-Oriented 2D Auto-Runner & Auto-Battle Roguelite RPG",
+    cover: {
+      file: "image_kucing_oren_rogue_knight_1",
+      guide: "Show Title Screen / Hero Banner",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Personal Project" },
+      { label: "Period", value: "2020" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "1 Programmer and 1 Artist" },
+      { label: "Focus", value: "Gameplay Programming" },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/11BHbuZEpsVnafPYq4uuHq3s9cBKNjmpt/view?usp=sharing",
+    },
+    overview: [
+      "Kucing Oren: Rogue Knight! is a portrait-oriented 2D mobile auto-runner and auto-battle roguelite RPG. Players accompany an orange cat knight armed with a sword and wooden shield as he automatically runs and battles through vibrant stages—from lush jungles and icy snowfields to arid deserts—collecting coins and defeating waves of dark rat enemies alongside massive biome bosses. The game features a scroll-themed in-run roguelite upgrade system, a 4-slot active skill and consumable hotbar (Slash, Thrust, Earthquake, Rage, Magic Shield, Health Potion, and Revive Potion), a Boss Wanted hunt for unique stat-boosting necklaces, and permanent meta-progression via Open Scroll upgrades.",
+    ],
+    responsibilities: [
+      "Engineered core auto-runner, auto-battle, and stage progression gameplay systems, including top-bar enemy wave and boss tracking across jungle, snow, and desert biomes.",
+      "Developed the in-run roguelite upgrade system presenting 3 randomized scroll-based choices per trigger, including Attack Speed, Sword Damage, Health Potion boosts, and active skill unlocks/upgrades.",
+      "Implemented the 4-slot active skill and consumable hotbar with cooldown and stock tracking for Slash, Thrust, Earthquake, Rage, Magic Shield, Health Potion, and Revive Potion.",
+      "Built the Boss Wanted bounty system for earning attribute-boosting necklaces alongside permanent meta-progression through the Open Scroll skill and character status upgrade system.",
+      "Integrated 2D top-down geometric art assets, enemy/boss variants, environmental hazards, and parchment scroll-themed UI across gameplay, upgrade menus, stage-clear screens, and character status panels.",
+    ],
+    blocks: [
+      {
+        heading: "Auto-Runner, Auto-Battle & Biome Progression",
+        images: [
+          { file: "image_kucing_oren_rogue_knight_2", guide: "Show Jungle Biome & Boss Fight" },
+          { file: "image_kucing_oren_rogue_knight_3", guide: "Show Snow Biome" },
+          { file: "image_kucing_oren_rogue_knight_4", guide: "Show Snow Biome & Boss Fight" },
+          { file: "image_kucing_oren_rogue_knight_6", guide: "Show Stage Complete After Beat Boss" },
+        ],
+        body: [
+          "Engineered core auto-runner, auto-battle, and stage progression gameplay systems, including top-bar enemy wave and boss tracking across jungle, snow, and desert biomes.",
+        ],
+      },
+      {
+        heading: "4-Slot Active Skill & Consumable Hotbar",
+        images: [
+          { file: "image_kucing_oren_rogue_knight_5", guide: "Show 4-Slot Hotbar with Active Skills & Cooldowns" },
+          { file: "image_kucing_oren_rogue_knight_8", guide: "Show Revive Potion" },
+        ],
+        body: [
+          "Implemented the 4-slot active skill and consumable hotbar with cooldown and stock tracking for Slash, Thrust, Earthquake, Rage, Magic Shield, Health Potion, and Revive Potion.",
+        ],
+      },
+      {
+        heading: "In-Run Roguelite Scroll Upgrades",
+        images: [
+          { file: "image_kucing_oren_rogue_knight_7", guide: "Show In-Run Scroll Upgrade Menu - 3 Choices" },
+        ],
+        body: [
+          "Developed the in-run roguelite upgrade system presenting 3 randomized scroll-based choices per trigger, including Attack Speed, Sword Damage, Health Potion boosts, and active skill unlocks/upgrades.",
+        ],
+      },
+      {
+        heading: "Boss Wanted, Necklaces & Permanent Meta-Progression",
+        images: [
+          { file: "image_kucing_oren_rogue_knight_9", guide: "Show Shop / Necklace System" },
+          { file: "image_kucing_oren_rogue_knight_10", guide: "Show Permanent Scroll Upgrade / Level Up" },
+          { file: "image_kucing_oren_rogue_knight_11", guide: "Show Character Status & Open Scroll Menu" },
+          { file: "image_kucing_oren_rogue_knight_12", guide: "Show Gameplay / Parchment Scroll-Themed UI" },
+        ],
+        body: [
+          "Built the Boss Wanted bounty system for earning attribute-boosting necklaces alongside permanent meta-progression through the Open Scroll skill and character status upgrade system, wrapped in parchment scroll-themed UI.",
+        ],
+      },
+    ],
+  },
 ];
