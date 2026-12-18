@@ -716,4 +716,47 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "solitaire-garden-escapes",
+    title: "Solitaire Garden Escapes",
+    subtitle: "Developed the Jigsaw Mini-Game & Editor Tools, and Integrated the Club System",
+    cover: { file: "image_solitaire_garden_escape_1", guide: "Show Stage menu" },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Alegrium (PT. Alegrium Digital Ventures)" },
+      { label: "Time On Project", value: "2020" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "3–5 Person Programming Team" },
+      { label: "Focus", value: "Gameplay Programming" },
+    ],
+    link: {
+      label: "Google Play",
+      url: "https://play.google.com/store/apps/details?id=com.pyoko.solitaire",
+    },
+    overview: [
+      "Solitaire Garden Escapes is a casual TriPeaks Solitaire card game combining addictive card-matching mechanics with colorful garden progression. Players clear increasingly challenging board layouts using streak bonuses, Undo, Wild Cards, and boosters while unlocking and harvesting timer-based flowers on an isometric garden map, earning extra coins from companion characters (such as Bruno the cat). Beyond the core loop, the game features a Jigsaw Puzzle collection (Puzzle Corner) with upgradeable reward chests, competitive Global & Friends Garden Tournaments with tiered divisions, and a social Club System supporting up to 30 members with chat, gift requests, a Club Shop, and Club Perks—all wrapped in a vibrant, high-contrast visual style built for both quick and extended sessions.",
+    ],
+    responsibilities: [
+      "Developed the Jigsaw Mini-Game features and built a custom Unity Editor tool to automate updating jigsaw puzzle assets.",
+      "Integrated backend-driven Club System features into the core game.",
+    ],
+    blocks: [
+      {
+        heading: "Jigsaw Mini Game",
+        images: [{ file: "image_solitaire_garden_escape_3", guide: "Show jigsaw mini game" }],
+        body: [
+          "Designed and implemented the Jigsaw Mini-Game feature and integrated it seamlessly into the core game loop. To streamline content updates, built a custom Unity Editor tool that allows designers and developers to easily add new puzzle images. The editor automatically slices and generates jigsaw puzzle pieces directly from source artwork provided by artists, significantly reducing manual setup time.",
+        ],
+        tech: ["Unity", "C#"],
+      },
+      {
+        heading: "Club System",
+        images: [{ file: "image_solitaire_garden_escape_4", guide: "Club system" }],
+        body: [
+          "Integrated backend-managed Club System APIs into the Unity client and connected them with the core game, handling key member management flows such as joining a club, leaving a club, and updating member data and statuses.",
+        ],
+        tech: ["Unity", "C#"],
+      },
+    ],
+  },
 ];
