@@ -994,4 +994,124 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "tebak-plat-nomor",
+    title: "Tebak Plat Nomor",
+    subtitle: "Mobile word and trivia puzzle game inspired by Indonesian license plates",
+    cover: {
+      file: "image_tebak_plat_nomor_1",
+      guide: "Main Menu, Main Gameplay, Weekly Challenge, On-Screen Keyboard, Hint Window, Leaderboard",
+    },
+    meta: [
+      { label: "Role", value: "Unity & C# Game Developer" },
+      { label: "Studio", value: "CascadePlay" },
+      { label: "Period", value: "2017" },
+      { label: "Platform", value: "Android & iOS" },
+      { label: "Team", value: "1 Programmer & 1 Artist" },
+      { label: "Focus", value: "Core gameplay systems, custom keyboard controls, local/cloud data persistence, and third-party SDK integrations" },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/16ESXtmfeCn-PAAdPDbP097IyMwPLuZ-Q/view?usp=sharing",
+    },
+    overview: [
+      "Tebak Plat Nomor is a mobile word and trivia puzzle game inspired by Indonesian license plates. Players are shown stylized license plates combining letters and numbers that playfully resemble Indonesian words or phrases in leet-speak style. Using a custom on-screen keyboard, players must guess the hidden word or phrase before the 20-second timer runs out. The game features a main mode with 300 puzzles, a Weekly Challenge mode with 20 puzzles, a hint/ticket system for tougher plates, as well as leaderboards, achievements, ads, and in-app purchase integrations.",
+    ],
+    responsibilities: [
+      "Architected separate puzzle generators and gameplay loops for the main mode (300 levels) and Weekly Challenge mode (20 levels) with a 20-second per-question timer.",
+      "Implemented a custom touchscreen on-screen keyboard with letter input, deletion, and tap audio feedback.",
+      "Implemented player onboarding with a built-in tutorial, hint ticket mechanics, and animated feedback pop-ups.",
+      "Managed local data persistence using Unity PlayerPrefs alongside an SQLite database (tpn.db) for level completion checklists.",
+      "Integrated Firebase Realtime Database to support online puzzle data and versioning alongside local JSON level data.",
+      "Integrated Google Play Games Services for leaderboards and milestone achievements.",
+      "Integrated Google Mobile Ads (including rewarded ads), Unity Ads, and in-app purchase functionality via a dedicated Plugin Controller.",
+      "Organized scenes, scripts, prefabs, audio (BGM/SFX), animations, custom fonts, and native plugins in a clean, modular project structure.",
+    ],
+    blocks: [
+      {
+        heading: "Core Gameplay & Puzzle Generation",
+        images: [
+          {
+            file: "image_tebak_plat_nomor_2",
+            guide: "License plate question, blank answer slots, 20-second timer, and feedback pop-up",
+          },
+        ],
+        body: [
+          "The core game flow moves smoothly from the splash screen to the main menu, where players can launch the main mode, enter the Weekly Challenge, or view leaderboards and achievements. During gameplay, a built-in tutorial guides first-time players before dropping them into the puzzle loop. Each plate is paired with blank answer slots, a 20-second countdown, and an option to spend hint tickets on difficult questions. Animated pop-ups display right or wrong feedback, update the score, and transition into the next question or session summary/restart flow.",
+        ],
+        tech: ["Unity", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Separate puzzle generators manage the 300-level main mode (gameplay) and the 20-level Weekly Challenge mode (gameplay-weekly).",
+              "Each prompt is paired with its corresponding answer from a structured JSON file (leveldata.txt) stored in Resources/.",
+              "A dedicated timer system handles the 20-second countdown per question and triggers result states when time runs out or the player submits an answer.",
+              "Separate Test and etc scenes are maintained for isolated development and testing.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Custom Keyboard & UI Feedback",
+        images: [
+          {
+            file: "image_tebak_plat_nomor_3",
+            guide: "Custom on-screen keyboard, hint window UI, and animated score reveal",
+          },
+        ],
+        body: [
+          "To provide a smooth mobile word-guessing experience, the game uses a custom on-screen keyboard built specifically for touch input rather than relying on the native OS keyboard. This keeps the layout consistent across screen sizes and ties directly into the game's audio and animation systems.",
+        ],
+        tech: ["Unity UI", "Animator"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "A dedicated keyboard controller handles letter taps, deletions, and interactive tap sound effects tailored for touchscreens.",
+              "Distinct background music tracks (BGM/) separate menu and gameplay moods, paired with sound effects (SFX/) for taps, correct answers, and incorrect guesses.",
+              "Animator controllers and clips drive UI transitions for pop-ups, score reveals, feedback banners, hints, and new license plate sign transitions.",
+              "Custom license-plate-style typography and UI graphics are stored in fonts/ and Assets/.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Scoring, Progression & Data Persistence",
+        body: [
+          "Scoring, progression, and saving are handled locally to reliably track current scores, high scores, completed levels, and available hint tickets, while also supporting cloud-referenced puzzle data for live content updates.",
+        ],
+        tech: ["Unity PlayerPrefs", "SQLite (tpn.db)", "JSON", "Firebase Realtime Database"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Unity PlayerPrefs handles lightweight local values such as scores and hint tickets, while a local SQLite database (tpn.db) tracks detailed level completion checklists.",
+              "Puzzle prompts and answers are stored locally in Resources/leveldata.txt (JSON format).",
+              "Firebase Realtime Database integration allows puzzle data and versioning to be referenced online alongside the built-in JSON file.",
+              "Persistent service templates such as DatabaseController and PluginController are structured as reusable prefabs.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Social, Monetization & Ads",
+        body: [
+          "The game integrates social progression and monetization features isolated from core gameplay logic inside a dedicated Plugin Controller/ folder.",
+        ],
+        tech: ["Google Play Games Services", "Google Mobile Ads", "Unity Ads", "In-App Purchases"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Google Play Games Services handles leaderboards and milestone achievements (welcoming new players, using hint tickets, and reaching plate milestones from 25 up to 300).",
+              "Google Mobile Ads (including rewarded ads) and Unity Ads settings are integrated for ad monetization.",
+              "A dedicated controller manages in-app purchase functionality.",
+              "Native Android/iOS plugins, Firebase SDKs, SQLite libraries, and Google configuration files are isolated under Firebase/, Plugins/, Editor Default Resources/, StreamingAssets/, and UDPInstaller/.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
