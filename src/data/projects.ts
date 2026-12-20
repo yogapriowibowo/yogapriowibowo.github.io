@@ -1114,4 +1114,74 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "raptor-pos",
+    title: "Point of Sales & Self-Ordering Kiosk",
+    subtitle: "Unity-based Point of Sales (POS) and restaurant management system for real-world operations",
+    cover: { file: "image_raptor_pos_1", guide: "Company Logo" },
+    meta: [
+      { label: "Role", value: "Software Developer (CRM)" },
+      { label: "Company", value: "Raptor POS" },
+      { label: "Period", value: "October 2017 – July 2019" },
+      { label: "Focus", value: "Unity-based UI/system logic, hardware device integration and multi-terminal synchronization" },
+    ],
+    link: { label: "Company", url: "https://www.raptorpos.com" },
+    overview: [
+      "Raptor POS is a Unity-based Point of Sales (POS) and restaurant management system built for real-world business operations. The application uses Unity as the primary interface layer to power interactive user flows, restaurant queue management, and self-ordering kiosk experiences. It also integrates with physical payment and identification hardware to support daily in-store transactions across multiple terminals.",
+    ],
+    responsibilities: [
+      "Developed a Unity-based Point of Sales and restaurant management system for real-world business use",
+      "Built interactive user flows and system logic using Unity as the primary interface layer",
+      "Integrated physical hardware devices including RFID scanners, cash payment machines, self-ordering kiosks, and EDC machines",
+      "Implemented a restaurant queue system using RPC-based communication to synchronize operations across multiple terminals",
+    ],
+    blocks: [
+      {
+        heading: "Interactive POS & Self-Ordering Kiosk Interface",
+        body: [
+          "The system uses Unity as the primary interface layer to deliver responsive and interactive user flows for both staff-operated POS terminals and customer-facing self-ordering kiosks. This enables restaurants to manage orders and daily operations smoothly within a single unified interface.",
+        ],
+        tech: ["Unity3D", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Built interactive user flows and core system logic using Unity as the main front-end layer for real-world restaurant environments.",
+              "Developed dedicated interface flows for both Point of Sales management and self-ordering kiosk usage.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Physical Hardware Integration",
+        body: [
+          "To support end-to-end restaurant transactions in real-world operations, the Unity application communicates directly with multiple external physical devices. This bridges the digital interface with on-site payment and identification hardware.",
+        ],
+        tech: ["RFID Scanner", "Cash Payment Machine", "EDC Machine", "Self-Ordering Kiosk"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Integrated RFID scanners, cash payment machines, self-ordering kiosks, and EDC machines into the Unity-based POS system to handle real-world business workflows.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Restaurant Queue System & Multi-Terminal Synchronization",
+        body: [
+          "The restaurant queue system keeps order statuses and operations synchronized in real time across multiple connected terminals inside the venue, ensuring consistent data between ordering stations and queue displays.",
+        ],
+        tech: ["RPC-based Communication"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Implemented the restaurant queue system using RPC-based communication to synchronize operations across multiple terminals reliably.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
