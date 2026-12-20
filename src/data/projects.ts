@@ -835,4 +835,163 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "nahan-kentut-simulator",
+    title: "Nahan Kentut Simulator",
+    subtitle: "A lighthearted 2D casual mobile tilt-balancing game",
+    cover: {
+      file: "image_nahan_kentut_simulator_1",
+      guide: "Show Title Screen / Hero Banner",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "CascadePlay" },
+      { label: "Period", value: "2017 & 2019" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "Solo Dev" },
+      { label: "Focus", value: "Gameplay programming, UI/UX integration and mobile monetization" },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/1QVuIDoW4mouFEbtfNUsy7QJhwa7D6Ldg/view?usp=sharing",
+    },
+    overview: [
+      "Nahan Kentut Simulator (developed under CascadePlay) is a lighthearted 2D casual mobile arcade and balancing game built for Android and iOS, featuring landscape-ready mobile settings and tilt controls. Players help a character named Bayu keep his balance and \"hold in a fart\" across everyday social situations—from his bedroom and breakfast table to public transit (Angkot) and school—tilting their device to stay upright while collecting floating stars, managing rising pressure over time, and completing stage-specific survival or collection objectives.",
+    ],
+    responsibilities: [
+      "Engineered the accelerometer tilt-based balancing gameplay loop across a four-scene flow (SplashScreen, Intro, MainMenu, and GamePlay), featuring dynamic pressure buildup, character facial expression changes, vignette and camera warnings, and a sudden-death difficulty timer.",
+      "Developed a data-driven stage, mission, and progression system for 5 playable levels (Kamar, Sarapan, Angkot 1, Sekolah, and Angkot 2) configured via a centralized JSON file (gamedata.txt), supporting survival and star-collection objectives, unlock states, and gold/silver medal rewards.",
+      "Built the scoring, result screen, and local save data systems using Unity's built-in preferences to persist unlocked levels, completed missions, medals, selected difficulty, high scores, tutorial completion, and app-rating prompt timing, complete with sequential tap-to-skip score-counting animations.",
+      "Implemented mobile monetization and store integrations using Unity LevelPlay for interstitial and rewarded video ads (with automatic reloading and reward callbacks) alongside Unity Purchasing for non-consumable in-app purchases to unlock levels 2 through 5.",
+      "Structured a reusable prefab architecture and expressive 2D UI/audio pipeline, packaging stage environments (Kamar, RuangMakan, Kelas, Angkot, Theater), playable/NPC characters, animated menus, slide-out side menus, quick tutorial overlays, BGM tracks, and event-driven SFX prefabs (bubbles, farts, star pickups, stamps, and celebratory fanfare).",
+    ],
+    blocks: [
+      {
+        heading: "Accelerometer Tilt-Balancing Loop",
+        images: [
+          { file: "image_nahan_kentut_simulator_2", guide: "Show Intro Story Animation" },
+          { file: "image_nahan_kentut_simulator_3", guide: "Show Tilt-Based Gameplay & Pressure Warnings" },
+        ],
+        body: [
+          "Engineered the accelerometer tilt-based balancing gameplay loop across a four-scene flow (SplashScreen, Intro, MainMenu, and GamePlay), featuring dynamic pressure buildup, character facial expression changes, vignette and camera warnings, and a sudden-death difficulty timer.",
+        ],
+      },
+      {
+        heading: "Data-Driven Stages & Mission Progression",
+        images: [
+          { file: "image_nahan_kentut_simulator_4", guide: "Show Main Menu & Stage Selection" },
+          { file: "image_nahan_kentut_simulator_5", guide: "Show Level Description & Unlock Objective Popup" },
+        ],
+        body: [
+          "Developed a data-driven stage, mission, and progression system for 5 playable levels (Kamar, Sarapan, Angkot 1, Sekolah, and Angkot 2) configured via a centralized JSON file (gamedata.txt), supporting survival and star-collection objectives, unlock states, and gold/silver medal rewards.",
+        ],
+      },
+      {
+        heading: "Scoring, Result Screen & Local Save Data",
+        images: [
+          { file: "image_nahan_kentut_simulator_6", guide: "Show Result Window & Animated Score Counting" },
+        ],
+        body: [
+          "Built the scoring, result screen, and local save data systems using Unity's built-in preferences to persist unlocked levels, completed missions, medals, selected difficulty, high scores, tutorial completion, and app-rating prompt timing, complete with sequential tap-to-skip score-counting animations.",
+        ],
+      },
+      {
+        heading: "Mobile Monetization & In-App Purchases",
+        images: [
+          { file: "image_nahan_kentut_simulator_7", guide: "Show In-App Purchase Popup / Locked Stages" },
+        ],
+        body: [
+          "Implemented mobile monetization and store integrations using Unity LevelPlay for interstitial and rewarded video ads (with automatic reloading and reward callbacks) alongside Unity Purchasing for non-consumable in-app purchases to unlock levels 2 through 5.",
+        ],
+        tech: ["Unity LevelPlay", "Unity Purchasing"],
+      },
+      {
+        heading: "Reusable Prefab Architecture & Audio/UI Pipeline",
+        images: [
+          { file: "image_nahan_kentut_simulator_8", guide: "Show Quick Tutorial Overlay & Character Reactions" },
+        ],
+        body: [
+          "Structured a reusable prefab architecture and expressive 2D UI/audio pipeline, packaging stage environments (Kamar, RuangMakan, Kelas, Angkot, Theater), playable/NPC characters, animated menus, slide-out side menus, quick tutorial overlays, BGM tracks, and event-driven SFX prefabs (bubbles, farts, star pickups, stamps, and celebratory fanfare).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "jump-jump-and-fall",
+    title: "Jump Jump And Fall",
+    subtitle: "A Minimalist 2D Endless Precision Platformer",
+    cover: {
+      file: "image_jump_jump_and_fall_1",
+      guide: "Show Title Screen / Hero Banner",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Cascade Play" },
+      { label: "Period", value: "2016" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "Solo Dev" },
+      { label: "Focus", value: "Gameplay Programming, Physics Tuning & UI/UX Integration" },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/1_1zztUwtaJiVHiJodunBTXES8DnIGGs-/view?usp=sharing",
+    },
+    overview: [
+      "Jump Jump And Fall (developed under Cascade Play) is a minimalist 2D endless precision platformer designed for mobile play. Players control a square character and leap across a continuous series of dynamically spaced pillars, carefully timing each jump to land safely while collecting diamond coins to reach the highest score. Built around a clean, high-contrast warm cream and maroon visual palette, the game keeps players focused on jump distance, balance physics, and expressive character feedback.",
+    ],
+    responsibilities: [
+      "Engineered the one-touch hold-to-charge jump mechanic with a live top POWER indicator bar.",
+      "Developed a dynamic endless platform progression system with shifting pillar positions, heights, gaps, and visual variations.",
+      "Tuned 2D rotation and balance physics for risk-reward edge landings.",
+      "Built a reactive character expression system that updates facial animations in real time based on gameplay state.",
+      "Designed the diamond coin collection, scoring HUD, and Fall Down Game Over screen with Leaderboard, Trophy, and Rate Us integrations.",
+    ],
+    blocks: [
+      {
+        heading: "Hold-to-Charge Jump Mechanic",
+        images: [
+          { file: "image_jump_jump_and_fall_2", guide: "Show Hold-to-Charge Jump & POWER Bar" },
+        ],
+        body: [
+          "Engineered the one-touch hold-to-charge jump mechanic, allowing players to hold the screen to fill the top POWER indicator bar and release to launch the character across varying distances and heights.",
+        ],
+      },
+      {
+        heading: "Dynamic Endless Platform Progression",
+        images: [
+          { file: "image_jump_jump_and_fall_3", guide: "Show Dynamic Pillar Heights & Side-Support Variation" },
+        ],
+        body: [
+          "Developed a dynamic endless platform progression system featuring shifting pillar positions, heights, and gaps, along with pillar visual variations (such as side-supported platforms appearing as the score progresses) that demand sharper landing accuracy.",
+        ],
+      },
+      {
+        heading: "2D Rotation & Balance Physics",
+        images: [
+          { file: "image_jump_jump_and_fall_4", guide: "Show Edge-Landing Balance Physics & Tilt" },
+        ],
+        body: [
+          "Tuned 2D rotation and balance physics to deliver a risk-reward landing feel, allowing the character to tilt, slide, or narrowly balance on pillar edges before tumbling down.",
+        ],
+      },
+      {
+        heading: "Reactive Character Expression System",
+        images: [
+          { file: "image_jump_jump_and_fall_5", guide: "Show Reactive Facial Expressions Mid-Air & Edge Slip" },
+        ],
+        body: [
+          "Built a reactive character expression system that switches facial animations in real time based on gameplay states: relaxed smile when idle, excited while airborne, tense/wincing (> <) near edges or slipping, and sad on Game Over.",
+        ],
+      },
+      {
+        heading: "Scoring HUD & Game Over Screen",
+        images: [
+          { file: "image_jump_jump_and_fall_6", guide: "Show Fall Down Game Over Screen & Score Summary" },
+        ],
+        body: [
+          "Designed the diamond coin collection, scoring HUD, and Fall Down Game Over screen displaying HIGH SCORE, SCORE, quick Retry action, and menu integrations for Leaderboard, Trophy, and Rate Us.",
+        ],
+      },
+    ],
+  },
 ];
