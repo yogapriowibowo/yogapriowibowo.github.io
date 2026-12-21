@@ -1325,4 +1325,160 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "english-virtual-life",
+    title: "English Virtual Life",
+    subtitle: "Esa Unggul University (Undergraduate Thesis) - Game Developer",
+    cover: {
+      file: "image_english_virtual_life_1",
+      guide: "Show Main Menu Hub Room, Stage Selection Book, Gameplay Conversation, and Result Panel",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Esa Unggul University (Undergraduate Thesis)" },
+      { label: "Period", value: "2017" },
+      { label: "Platform", value: "Android (Google Cardboard / Daydream)" },
+      { label: "Team", value: "Solo Developer" },
+      {
+        label: "Focus",
+        value: "VR gaze interaction, Android speech recognition integration, JSON dialogue system & core gameplay implementation",
+      },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/10W9hU6xk7t0uRbGI8YdGLE1gNK2IoIIt/view?usp=sharing",
+    },
+    overview: [
+      "English Virtual Life is a 3D educational VR game built in Unity for Android (Google Cardboard / Daydream) using Google VR and Android Speech Recognition. Players practice everyday English conversations and grammar tenses by looking at objects or characters in virtual environments and speaking their responses out loud. The game features 6 story-driven stages across different locations—School, Player House, Town Park, Locker Room, Joe's Room, and a Fast Food restaurant—plus an interactive tutorial.",
+    ],
+    responsibilities: [
+      "Built a 3D VR educational game in Unity for Android using the Google VR SDK.",
+      "Implemented gaze-based and voice-controlled navigation across the Main Menu (Hub Room), Stage Selection, and Tutorial.",
+      "Integrated Android Speech Recognition (en-US) with word-matching and exact-match scoring logic.",
+      "Designed and implemented a JSON-based dialogue, text clue, and image clue system.",
+      "Implemented local high score saving and stage progression tracking using Unity PlayerPrefs.",
+      "Built keyboard shortcut tools (F1–F8) to simulate voice commands during development and testing.",
+    ],
+    blocks: [
+      {
+        heading: "Main Menu, Stage Selection & Core Game Flow",
+        images: [
+          {
+            file: "image_english_virtual_life_2",
+            guide: "Show Hub Room with Desk, Book, Door, and Stage Selection Book",
+          },
+        ],
+        body: [
+          'The game starts in a 3D Main Menu (Hub Room) where players use gaze and voice commands to interact with objects: the Desk ("tutorial"), the Book ("play" to browse and choose stages), or the Door ("exit" to quit). Inside the book menu, players flip between the 6 story stages using "next" / "previous" voice commands to view each stage\'s preview photo, story summary, grammar topic, and saved best score, then say "yes" to launch the stage.',
+          "An optional 5-topic Tutorial teaches players how to interact with triggers, use the dialogue box, read text and image clues, and speak responses. During gameplay, players converse with characters (Joe and Lisa) by speaking greetings and full sentences—sometimes guided by fill-in-the-blank text clues or image clues—then confirm or clear their spoken response. Once a stage's final dialogue is completed, a result panel displays the matched response score out of the total lines, saves any new high score, and returns the player to the Main Menu.",
+        ],
+        tech: ["Unity", "Google VR SDK"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Used a 3D cursor in VR to trigger interactive areas on characters, UI buttons, and menu objects.",
+              "Changed the cursor texture dynamically to indicate system states: normal, listening, speaking, processing, saved, or stopped.",
+              "Built animated camera transitions and prop interactions (doors, fences, and menu book) to support smooth VR navigation.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Speech Recognition & Answer Matching",
+        images: [
+          {
+            file: "image_english_virtual_life_3",
+            guide: "Show active conversation with voice listening cursor state and matched response",
+          },
+        ],
+        body: [
+          "Players progress through conversations by speaking directly into the Android device microphone. This system converts spoken English into text and evaluates it against the expected stage script.",
+        ],
+        tech: ["Android Speech Recognition Plugin (en-US)", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Captured player voice input in en-US using an Android speech recognition plugin and converted it into text at runtime.",
+              "Compared the recognized text against expected answers defined for each stage.",
+              "Triggered character conversations when the spoken greeting reached at least a 60% word match.",
+              "Evaluated and scored individual dialogue replies based on exact matches.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Dialogue & Clue System",
+        images: [
+          {
+            file: "image_english_virtual_life_4",
+            guide: "Show dialogue box with text clues and image clues",
+          },
+        ],
+        body: [
+          "To help players practice everyday conversations and grammar tenses effectively, the dialogue system combines spoken prompts with structured visual hints.",
+        ],
+        tech: ["JSON", "Unity UI"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              'Stored all NPC lines, player prompts, expected answers, text clues (multiple-choice grammar hints), and image clues (such as icons for "house", "window", "car", and "cooking") in a JSON-based script file.',
+              "Dynamically resized dialogue boxes to fit varying text lengths and clues inside the VR view.",
+              "Displayed a visual indicator whenever the player's spoken sentence matched the expected answer.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Stage Progression & Local Saving",
+        body: [
+          "Each of the 6 story stages tracks the player's best score, allowing players to replay stages to improve their accuracy and review their progress inside the Main Menu's stage selection book.",
+        ],
+        tech: ["Unity PlayerPrefs"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Saved the highest matched response score locally on the device for each of the 6 stages using Unity's built-in PlayerPrefs storage.",
+              "Loaded and displayed the saved best scores inside the Stage Selection book in the Main Menu.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Audio, Visuals & Environments",
+        body: [
+          "The game features distinct 3D environments for each story location along with animated characters and spatial audio to immerse players in everyday English scenarios.",
+        ],
+        tech: ["Unity", "Google VR Spatial Audio"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Integrated 3D environments for School, Player House, Town Park, Locker Room, Joe's Room, and Fast Food restaurant stages.",
+              "Incorporated animated characters (Joe and Lisa) and interactive props (doors, fences, menu book, and camera transitions).",
+              "Applied custom fonts, shaders, and Google VR spatial audio libraries included with the Google VR SDK.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Developer Testing Mode",
+        body: [
+          "Testing VR voice interactions directly on an Android device can slow down iteration. A built-in testing mode allows rapid verification inside the Unity Editor.",
+        ],
+        tech: ["Unity Input (Keyboard Shortcuts)"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Implemented keyboard shortcuts (F1–F8) inside the menu, tutorial, and gameplay controllers to simulate voice commands and dialogue answers during development without needing an Android device.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
