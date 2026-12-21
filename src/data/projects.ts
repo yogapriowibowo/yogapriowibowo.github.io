@@ -1481,4 +1481,124 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "asal-tebak-puno",
+    title: "Asal Tebak Puno",
+    subtitle: "GameLevelOne - Mobile trivia and word-guessing game filled with local Indonesian comedy",
+    cover: {
+      file: "image_asal_tebak_puno_1",
+      guide: "Title Screen, Opening Comic Cutscene, Level Selection, Core Gameplay, Hint System, and Result Screen",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "GameLevelOne" },
+      { label: "Period", value: "2016" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "1 Programmer" },
+      {
+        label: "Focus",
+        value: "Core gameplay loop, comic cutscene presentation, UI/UX implementation, hint system, and local cultural identity",
+      },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/1qJ8ErfcoIPvgoHRIUiYVKy1oTG4WiXvd/view?usp=sharing",
+    },
+    overview: [
+      "Asal Tebak Puno is a mobile trivia and word-guessing game filled with local Indonesian comedy, developed in collaboration with Damn! I Love Indonesia. Featuring traditional Javanese shadow puppet (Punokawan) characters in a modern cartoon illustration style, the game challenges players to translate quirky literal English phrases back into their proper Indonesian expressions.",
+    ],
+    responsibilities: [
+      "Implemented core English-to-Indonesian literal translation trivia gameplay with a custom in-game QWERTY keyboard and countdown timer.",
+      "Built interactive game modes including Normal Mode, Random Mode, a locked English Mode preview, and the Worlds selection screen.",
+      "Integrated the comic-style opening cutscene featuring the Punokawan characters and Damn! I Love Indonesia gunungan wayang screen transitions.",
+      "Implemented onboarding (How To Play), starter bonuses, and 6 types of hint items to support player progression.",
+      "Integrated the 3-star scoring system, level result screen, social sharing feature, and the Create Question (Buat Soal) entry point.",
+      "Implemented cohesive ethnic-modern background music and interactive sound effects across buttons, typing, and answer feedback.",
+    ],
+    blocks: [
+      {
+        heading: "Main Menu, Game Modes & World Selection",
+        images: [
+          {
+            file: "image_asal_tebak_puno_2",
+            guide: "Main Menu with Punokawan characters, mode options, Worlds, and Create Question button",
+          },
+        ],
+        body: [
+          "The dynamic title screen features the Punokawan characters driving a red car against a city skyline and Mega Mendung cloud motifs. From the home screen, players can choose between Normal Mode, Random Mode, and a locked English Mode, browse different city/region Worlds, or access the user-generated content feature via the Create Question (Buat Soal) button.",
+        ],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "The Jakarta world offers 10 stages with a 3-star rating system per question.",
+              "Transitions between screens use a signature gunungan wayang animation adorned with Damn! I Love Indonesia ornaments, reinforcing the game's strong local brand identity.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Comic-Style Opening Cutscene",
+        images: [
+          {
+            file: "image_asal_tebak_puno_3",
+            guide: "Interactive comic panels with Punokawan passing Monas and meeting foreign tourists",
+          },
+        ],
+        body: [
+          "Before entering gameplay, the story is introduced through interactive comic panels. The Punokawan tour Jakarta, passing Monas, before encountering two foreign tourists who ask \"How to go to Monas?\". With signature local humor, Semar replies \"Of course Little-Little I Can!\", setting up the lighthearted literal-translation premise of the game.",
+        ],
+      },
+      {
+        heading: "Core Gameplay & Custom Keyboard",
+        images: [
+          {
+            file: "image_asal_tebak_puno_4",
+            guide: "Question 1 clue 'Enter wind', timer bar, custom QWERTY keyboard, and correct answer feedback",
+          },
+        ],
+        body: [
+          "During the core quiz session, players are presented with a humorous literal English clue and a countdown timer at the top of the screen. For example, on Question 1, the clue \"Enter wind\" appears and players use the custom in-game QWERTY keyboard to type \"MASUK ANGIN\" before tapping SUBMIT.",
+        ],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Submitting the correct answer immediately triggers celebratory feedback displaying \"Benar, selamat ya!\" accompanied by cheering sound effects, delivering responsive and rewarding interactions on every key press and stage completion.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Onboarding, Hint System & Starter Rewards",
+        images: [
+          {
+            file: "image_asal_tebak_puno_5",
+            guide: "How To Play guide and 6 hint item icons with starter bonus",
+          },
+        ],
+        body: [
+          "The How To Play screen clearly explains the interface layout and the functions of 6 distinct hint items—including revealing a single letter or word, adding extra time, and freezing the timer. Before starting play, users immediately receive a starter bonus consisting of stars and 10 units of each hint item.",
+        ],
+      },
+      {
+        heading: "Result Screen & Social Sharing",
+        images: [
+          {
+            file: "image_asal_tebak_puno_6",
+            guide: "3-star result screen with Replay, Next Stage, Main Menu, and Share buttons",
+          },
+        ],
+        body: [
+          "Upon completing a question, the result screen displays the player's earned rating (up to 3 stars) alongside options to Replay the level, proceed to the Next Stage, return to the Main Menu, or share their score directly to social media.",
+        ],
+      },
+      {
+        heading: "Visual Style & Audio Identity",
+        body: [
+          "The game blends parchment and classic scroll-inspired UI elements with gunungan wayang ornaments, Mega Mendung batik patterns, and expressive chibi Punokawan characters. This visual direction is paired with upbeat ethnic-modern background music and interactive sound effects across buttons, typing, and question completion to create a cohesive and entertaining experience.",
+        ],
+      },
+    ],
+  },
 ];
