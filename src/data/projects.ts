@@ -1184,4 +1184,145 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "hijaiyahqu",
+    title: "HijayahQu",
+    subtitle: "Client Project - 2D Educational Learning & Mini-Game",
+    cover: {
+      file: "image_hijaiyahqu_1",
+      guide: "Mode Selection, Main Menu, Flashcards, Memory Match, and Letter Tracing",
+    },
+    meta: [
+      { label: "Role", value: "Game Developer" },
+      { label: "Studio", value: "Self-Employed" },
+      { label: "Period", value: "2017" },
+      { label: "Platform", value: "Android" },
+      { label: "Team", value: "Solo Dev" },
+      { label: "Focus", value: "Dual-mode architecture, 2D letter tracing mechanics, audio organization & local progression system" },
+    ],
+    link: {
+      label: "Gameplay Video",
+      url: "https://drive.google.com/file/d/1qgEBriqudvn4k3I1ncsSmsxUxtKFTUTf/view?usp=sharing",
+    },
+    overview: [
+      "HijayahQu is a 2D educational learning and mini-game designed to help players learn the 29 Hijaiyah letters and their three basic vowel marks (Fathah, Kasrah, and Dammah). The game features three interactive modes: Introduction (flashcards with spoken pronunciation), Play (a timed memory card-matching game), and Write (guided letter tracing). Built with Unity URP presets for both Mobile and PC, it uses mouse/pointer-based input and supports an Escape/Back exit flow for Android and desktop.",
+    ],
+    responsibilities: [
+      "Designed and implemented a dual-mode architecture covering both basic Hijaiyah letters and vowel marks (Fathah, Kasrah, Dammah)",
+      "Built an interactive guided 2D letter tracing system with checkpoint validation and boundary collision detection",
+      "Implemented timed memory card-matching gameplay with randomized shuffling, countdown timer, and level unlocking",
+      "Created pronunciation flashcards with a one-tap automatic slideshow mode",
+      "Organized and integrated audio assets (voice clips, SFX, and adaptive background music) alongside local save persistence using PlayerPrefs",
+      "Structured the Unity project cleanly into reusable prefabs and 14 responsibility-separated C# scripts across 8 scenes",
+    ],
+    blocks: [
+      {
+        heading: "Dual-Mode Architecture & Navigation",
+        images: [
+          {
+            file: "image_hijaiyahqu_2",
+            guide: "Mode Selection and Main Menu for Letters and Vowel Marks",
+          },
+        ],
+        body: [
+          "HijayahQu supports two learning paths—basic Letters (Huruf) and Vowel Marks (Tanda Baca)—which lead into the same three core activities: Introduction, Play, and Write. A persistent session state manages the player's selected mode, activity, and letter/vowel choices across scene transitions without duplicating core gameplay logic.",
+        ],
+        tech: ["Unity (URP)", "C#", "Persistent Scene Objects"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Reused the same core scripts for both basic letters and vowel-mark modes, minimizing duplicate code while supporting 29 base letters and three vowel variations (Fathah, Kasrah, Dammah).",
+              "Built persistent audio and controller objects to preserve navigation and session state cleanly across the 8 gameplay and menu scenes.",
+              "Note: The current Build Settings include only SampleScene.unity; the 8 game scenes under Assets/HijaiyahQu-master/Scenes/ need to be added before exporting a build.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Introduction (Pronunciation & Auto-Play Flashcards)",
+        images: [
+          {
+            file: "image_hijaiyahqu_3",
+            guide: "Letter Flashcards and Enlarged Pronunciation Preview",
+          },
+        ],
+        body: [
+          "Players can browse Hijaiyah letter cards (or choose a vowel mark first), tap any card to enlarge it, and hear the corresponding spoken pronunciation. A one-tap auto-play mode automatically cycles through all 29 letters as a slideshow.",
+        ],
+        tech: ["Unity UI", "AudioSource", "Reusable Prefabs"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Paired visual card prefabs with organized voice recordings across four separate folders (base letters, Fathah, Kasrah, and Dammah).",
+              "Implemented an auto-play slideshow toggle that steps through each letter every 1.5 seconds.",
+              "Automatically muted looping background music during pronunciation practice so voice clips remain clear.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Play (Memory Match Gameplay & Scoring)",
+        images: [
+          {
+            file: "image_hijaiyahqu_4",
+            guide: "Level Select, Memory Match Grid, and Score Popup",
+          },
+        ],
+        body: [
+          "In Play mode, players select from 10 progressively unlocked levels and match randomized pairs of cards before the countdown timer runs out. Matching a pair rewards the player with a zoomed-in card preview, and completing a level unlocks the next one while recording any new high score.",
+        ],
+        tech: ["Unity", "C#", "PlayerPrefs"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Shuffled randomized card pairs into a grid controlled by a countdown timer bar and scored completed levels based on remaining time.",
+              "Tracked 10 unlockable levels per mode and triggered an automatic return to the level select screen 3 seconds after level completion or timeout.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Write (Guided Letter Tracing)",
+        images: [
+          {
+            file: "image_hijaiyahqu_5",
+            guide: "Guided Letter Tracing, Checkpoints, and Completion Menu",
+          },
+        ],
+        body: [
+          "Players select a letter (and vowel mark in tanda baca mode) and trace along guided checkpoints using mouse or touch drag. Completing a letter marks it with a checkmark, saves progress, and opens a completion menu to continue to the next letter, retry, or return to the letter list.",
+        ],
+        tech: ["Unity 2D Colliders", "Line Drawing Prefabs", "C#"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Implemented ordered checkpoint-based tracing with boundary colliders; going out of bounds resets the current stroke and triggers an error sound.",
+              "Supported multi-stroke letters, dynamic boundary segments for special looping letter shapes, and dot placement for dotted letters (such as Ba).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Audio, Feedback & Local Save System",
+        body: [
+          "All player interactions are backed by structured audio feedback and offline progress tracking, requiring no external ad networks, analytics SDKs, or online backends.",
+        ],
+        tech: ["Unity Audio", "PlayerPrefs"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Integrated dedicated sound effects for button clicks, card flips, correct matches, mistakes, level completion, and new high scores alongside looping background music.",
+              "Used Unity's local storage (PlayerPrefs) to save unlocked levels, high scores per level, and completion checkmarks for traced letters across both modes.",
+              "Structured all assets neatly inside Assets/HijaiyahQu-master/ across 8 scenes, 14 C# scripts, 5 reusable prefabs, 4 custom kid-friendly display fonts, sprites/materials, and categorized audio folders.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
