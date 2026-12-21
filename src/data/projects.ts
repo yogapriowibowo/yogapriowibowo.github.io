@@ -11,6 +11,104 @@ const indie = "Independent (freelance)";
 
 export const projects: Project[] = [
   {
+    slug: "easycoding",
+    title: "Unity C# Game Development: Fundamentals to Monetization",
+    subtitle: "EasyCoding — Course Instructor & Curriculum Developer",
+    cover: {
+      file: "image_easycoding_1",
+      guide: "Course thumbnail, Whack-a-Mole gameplay, Unity 6 Editor, AdMob setup",
+    },
+    meta: [
+      { label: "Role", value: "Course Instructor & Curriculum Developer" },
+      { label: "Client", value: "EasyCoding" },
+      { label: "Period", value: "Mid 2026 – December 2026" },
+      { label: "Platform", value: "Android (Build Target)" },
+      { label: "Team", value: "Solo Instructor & Developer" },
+      { label: "Focus", value: "Curriculum design, Unity 6 & C# instruction, 2D game architecture and AdMob monetization" },
+    ],
+    link: { label: "Course Page", url: "https://easycoding.id/kelas/unity-game-development" },
+    overview: [
+      "Unity C# Game Development: Fundamentals to Monetization is a comprehensive, beginner-friendly video training course designed to guide aspiring developers from zero experience to building and monetizing a complete 2D Android game. Starting with C# programming fundamentals and Object-Oriented Programming (OOP), students progress through core Unity 6 engine workflows and apply their knowledge by creating a full 2D Whack-a-Mole game featuring scoring, local leaderboards, animations, audio, and Google AdMob integration.",
+    ],
+    responsibilities: [
+      "Designed a structured end-to-end curriculum covering C# fundamentals, Unity 6 workflows, and mobile game monetization",
+      "Built a complete 2D Whack-a-Mole Android game project as the course capstone, structured with clean modular managers",
+      "Recorded, demonstrated, and explained practical workflows including IDE setup (JetBrains Rider), UI animation, audio scripting, and AI-assisted learning tools",
+      "Implemented and taught Google AdMob integration covering Banner, Interstitial, and Rewarded Ads (Watch Ads to Revive)",
+      "Demonstrated real-world post-production practices including gameplay polish, frequency capping, and debugging sessions",
+    ],
+    blocks: [
+      {
+        heading: "Curriculum & Core Fundamentals",
+        images: [{ file: "image_easycoding_2", guide: "Preview course video" }],
+        body: [
+          "The course is structured so complete beginners with no prior game development experience can build a solid technical foundation before diving into full game production. Learners begin with an overview of the game industry, 2D vs 3D development, Unity Hub and Unity 6 installation, and IDE comparison before setting up JetBrains Rider and introducing AI tools into their workflow.",
+          "From there, students learn essential C# programming concepts—variables, data types, operators, conditionals, loops, collections (Array, List, Dictionary), methods, access modifiers, static/constant variables, and basic OOP—followed by core Unity Engine systems including GameObjects, Components, Transforms, Prefabs, ScriptableObjects, lifecycle methods, collision detection, raycasting, and multi-platform input handling.",
+        ],
+        tech: ["Unity 6", "C#", "JetBrains Rider", "Visual Studio Code", "AI Tools"],
+      },
+      {
+        heading: "Hands-On Project: 2D Whack-a-Mole Game",
+        images: [
+          {
+            file: "image_easycoding_3",
+            guide: "Whack-a-Mole arena, main menu, pause and game over windows, local leaderboard",
+          },
+        ],
+        body: [
+          "To bridge theory and practice, the second half of the course centers on building a playable 2D Whack-a-Mole game targeting Android. The project emphasizes a structured framework, responsive UI design across resolutions, visual/audio feedback, and polished menu transitions.",
+          "Students walk through every stage of production—from setting up the arena, prefabs, and random spawn logic to creating interactive obstacles (bombs triggering game over), timers, local high scores, and a local leaderboard window.",
+        ],
+        tech: ["Unity 6", "TextMeshPro", "DOTween", "Unity Animator", "Audio Source & Listener"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Implemented a lightweight core framework consisting of GameManager, SaveManager, and UIManager to keep game state, data persistence, and screen transitions cleanly separated.",
+              "Built mole and bomb obstacle prefabs with randomized show-and-hide spawning logic, hit detection, and game over sequences.",
+              "Designed responsive UI screens (Main Menu, Gameplay, Pause with Restart, Game Over, and High Score/Leaderboard windows) using Unity Canvas and TextMeshPro.",
+              "Combined DOTween and Unity Animator for smooth popup animations and fade-in/fade-out menu transitions, explaining when to use each tool.",
+              "Integrated BGM and SFX playback controlled via script, including volume control and spawn/hit sound effects.",
+              "Saved high scores and leaderboard entries locally on the device.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Monetization with Google AdMob",
+        body: [
+          "A key goal of the course is helping students understand the fundamentals of mobile game monetization and ad ethics. The project integrates Google Mobile Ads (AdMob) from account registration and dashboard configuration through Unity SDK implementation and Android testing.",
+        ],
+        tech: ["Google AdMob", "Google Mobile Ads Plugin", "Android Build Pipeline"],
+        lists: [
+          {
+            title: "Technical",
+            items: [
+              "Guided students through creating an AdMob account, setting up Ads IDs and tester devices, and distinguishing between Test Ads IDs and Real Ads IDs inside Unity.",
+              "Implemented Banner Ads, Interstitial Ads, and Rewarded Video Ads (Watch Ads to Revive).",
+              "Added an Ads Frequency Capping system to maintain a fair player experience while monetizing.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Polish, Improvements & Bug Fixing",
+        body: [
+          "Rather than stopping at a working prototype, the course dedicates a final module to iterative polish and practical debugging. Students add VFX and score feedback, refine the game over sequence and popup transitions, and walk through real bug fixes covering UI screen show/hide logic, score submission issues, and hit-hole detection bugs before completing the final project review.",
+        ],
+        lists: [
+          {
+            title: "Target Audience & Outcomes",
+            items: [
+              "Designed for beginners, students, junior programmers, and aspiring indie developers who want a complete, monetized Android game in their starting portfolio.",
+              "By the end of the course, learners understand C# OOP fundamentals, Unity 6 2D development, responsive UI/UX, audio/animation scripting, and Google AdMob monetization—with no prior game development experience required.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "kuliner-nusantara",
     title: "Kuliner Nusantara",
     subtitle: "Triple-match mobile game with a recipe-collection meta layer",
